@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "733879936224",
+    "project_id": "readlist-55df6e09",
+    "storage_bucket": "readlist-55df6e09.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:733879936224:android:0559ccc20750074a525c85",
+        "android_client_info": {
+          "package_name": "com.example.readlist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXwIvsAWOa4-ZdFapC_PRv4k442iWuGj0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
